@@ -1,0 +1,35 @@
+{
+  "_readme": "Customer reviews shown in the Reviews tile. Each: image (screenshot path) + alt (a text description), OR text + name. Click a tile to view it full size. Only show reviews customers agreed to share.",
+  "title": "Reviews",
+  "link": "https://www.instagram.com/shounenbrace/",
+  "reviews": [
+    {
+      "text": null,
+      "name": null,
+      "image": "assets/instagram/review-1.jpg",
+      "alt": "Customer review: loved the beaded bracelet with smooth black beads and a white heart bead, excellent quality, comfortable to wear, and the maker was kind, patient and professional.",
+      "placeholder": false
+    },
+    {
+      "text": null,
+      "name": null,
+      "image": "assets/instagram/review-2.jpg",
+      "alt": "Customer review with a photo of a pink beaded bracelet: the bracelet was beautiful, great quality and design, better than the inspiration picture, and worth the price.",
+      "placeholder": false
+    },
+    {
+      "text": null,
+      "name": null,
+      "image": "assets/instagram/review-3.jpg",
+      "alt": "Customer review of a beaded keychain on a bag: cute details and the tiny bear, great quality, matches the photo exactly.",
+      "placeholder": false
+    },
+    {
+      "text": null,
+      "name": null,
+      "image": "assets/instagram/review-4.jpg",
+      "alt": "Customer review with a photo of a pink bow bracelet: really pretty, highly recommended, great quality for the price, will order more.",
+      "placeholder": false
+    }
+  ]
+}

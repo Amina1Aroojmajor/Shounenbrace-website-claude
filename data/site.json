@@ -1,0 +1,102 @@
+{
+  "_readme": "Editable site content. Anything with \"placeholder\": true renders a visible 'Placeholder' badge. Replace the text, then set placeholder to false (or delete the key) once the owner has confirmed it.",
+  "brand": "ShounenBrace",
+  "handle": "@shounenbrace",
+  "instagram": "https://www.instagram.com/shounenbrace/",
+  "logo": null,
+  "heroEyebrow": "Welcome to ShounenBrace",
+  "heroTitle": [
+    "Shounen",
+    "Brace"
+  ],
+  "heroLead": {
+    "text": "Welcome to the ShounenBrace website, home to handmade beaded accessories and jewellery. Browse our creations and message us on Instagram to order."
+  },
+  "ticker": [
+    "ShounenBrace",
+    "Follow @shounenbrace",
+    "New drops on Instagram",
+    "ShounenBrace"
+  ],
+  "intro": {
+    "title": "Follow every update on Instagram",
+    "text": "Instagram is currently the verified home of the brand. Follow @shounenbrace for the latest posts while the full storefront is being filled in."
+  },
+  "about": {
+    "title": "About ShounenBrace",
+    "paragraphs": [
+      {
+        "text": "ShounenBrace is a small business that grew out of a hobby: a love of making beaded jewellery by hand, which slowly turned into pieces made for others too."
+      },
+      {
+        "text": "The owner’s inspiration came from anime, hence the name ShounenBrace."
+      },
+      {
+        "text": "Custom non-anime jewellery is also available at all times, so you can ask for a piece in any style you like."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "How do I place an order?",
+      "a": "Send us a DM on Instagram (@shounenbrace). Custom items are available too."
+    },
+    {
+      "q": "What is the price range?",
+      "a": "The main discussion about price happens in messages. Generally, string jewellery costs less than metal jewellery; these are the two main bases we use. Send us a DM on Instagram (@shounenbrace) for a price."
+    },
+    {
+      "q": "What payment methods are accepted?",
+      "a": "We accept Easypaisa, JazzCash and bank transfer."
+    },
+    {
+      "q": "Where do you deliver and how long does it take?",
+      "a": "We deliver within Pakistan. Delivery fees apply, and the price varies based on the area and distance. Message us on Instagram to ask about delivery times."
+    },
+    {
+      "q": "How can I contact you?",
+      "a": "You can contact us only through Instagram, at @shounenbrace."
+    },
+    {
+      "q": "When can I expect a reply?",
+      "a": "The fastest replies usually come between 3pm and 9pm, when we’re most active. Other times may or may not work! Messages won’t usually be left for over a day, though."
+    }
+  ],
+  "contact": {
+    "intro": "You can contact us only through Instagram, at @shounenbrace.",
+    "channels": [
+      {
+        "label": "Instagram",
+        "value": "@shounenbrace",
+        "href": "https://www.instagram.com/shounenbrace/",
+        "verified": true
+      }
+    ]
+  },
+  "business": {
+    "eyebrow": "About the business",
+    "title": "Handmade beadwork, made for you",
+    "paragraphs": [
+      "ShounenBrace is a small beaded jewellery brand. We specialise in handmade bracelets and keychains, along with bag charms and other beaded pieces, with designs inspired by anime, fandoms and more.",
+      "We deliver across Pakistan, and we love making custom pieces: tell us the colours, characters or style you have in mind and we will bring it to life."
+    ],
+    "points": [
+      {
+        "title": "Beaded jewellery",
+        "text": "Bracelets and other handmade beadwork."
+      },
+      {
+        "title": "Keychains & charms",
+        "text": "Keychains and bag charms to carry your favourites."
+      },
+      {
+        "title": "Custom orders",
+        "text": "Pieces made to your own idea, colours and theme."
+      },
+      {
+        "title": "Pan-Pakistan delivery",
+        "text": "We deliver across Pakistan. Delivery fees apply."
+      }
+    ]
+  }
+}

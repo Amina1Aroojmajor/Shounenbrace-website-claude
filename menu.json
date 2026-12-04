@@ -1,0 +1,17 @@
+{
+  "brand": "ShounenBrace",
+  "source": {
+    "instagram": "https://www.instagram.com/shounenbrace/",
+    "researchStatus": "Instagram profile access restricted; navigation and offerings are not yet verified."
+  },
+  "menu": [
+    { "label": "Home", "href": "/", "type": "page" },
+    { "label": "Shop", "href": "/shop", "type": "page", "status": "confirm offerings before launch" },
+    { "label": "About", "href": "/about", "type": "page", "status": "content pending verification" },
+    { "label": "FAQ", "href": "/faq", "type": "page", "status": "policies and answers pending verification" },
+    { "label": "Contact", "href": "/contact", "type": "page", "status": "contact details pending verification" }
+  ],
+  "cta": [
+    { "label": "Follow on Instagram", "href": "https://www.instagram.com/shounenbrace/", "type": "external" }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "_readme": "Example creations, kept separate from navigation. Fields: name, category, description, alt, images (optional list of {src, alt}: shows a sliding carousel instead of a single image), image (path under assets/, or null for a placeholder panel), source (Instagram post URL), placeholder (true/false). No prices are shown or verified.",
+  "products": [
+    {
+      "name": "Creation 01",
+      "category": "Example creation",
+      "description": "An example of our beadwork, from Instagram.",
+      "alt": "Pink and pearl beaded bracelet with a butterfly charm and a bow charm on a chain",
+      "image": "assets/instagram/creation-01.jpg",
+      "source": "https://www.instagram.com/shounenbrace/p/Dd1r_XgCLKC/",
+      "placeholder": false
+    },
+    {
+      "name": "Creation 02",
+      "category": "Example creation",
+      "description": "An example of our beadwork, from Instagram.",
+      "alt": "Blue and silver beaded charm strands with a bow and lace ribbon hanging from a bag",
+      "image": "assets/instagram/creation-02.jpg",
+      "source": "https://www.instagram.com/shounenbrace/p/DdwVsiXiO51/",
+      "placeholder": false
+    },
+    {
+      "name": "Creation 03",
+      "category": "Example creation",
+      "description": "A beaded phone charm, shown from a few angles.",
+      "images": [
+        {
+          "src": "assets/instagram/creation-03-a.jpg",
+          "alt": "Beaded phone charm with a silver star, a flower bead frame, and purple, red and black beads, hanging against a plain wall"
+        },
+        {
+          "src": "assets/instagram/creation-03-b.jpg",
+          "alt": "Close view of the same beaded charm with a black star bead and purple bead at the bottom"
+        },
+        {
+          "src": "assets/instagram/creation-03-c.jpg",
+          "alt": "The beaded charm laid on a dark wooden surface"
+        }
+      ],
+      "source": null,
+      "placeholder": false
+    }
+  ]
+}
