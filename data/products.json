@@ -2,27 +2,27 @@
   "_readme": "Example creations, kept separate from navigation. Fields: name, category, description, alt, images (optional list of {src, alt}: shows a sliding carousel instead of a single image), image (path under assets/, or null for a placeholder panel), source (Instagram post URL), placeholder (true/false). No prices are shown or verified.",
   "products": [
     {
-      "name": "Creation 01",
+      "name": "Bracelet",
       "category": "Example creation",
-      "description": "An example of our beadwork, from Instagram.",
+      "description": "A pink and pearl beaded bracelet with a butterfly and bow charm.",
       "alt": "Pink and pearl beaded bracelet with a butterfly charm and a bow charm on a chain",
       "image": "assets/instagram/creation-01.jpg",
       "source": "https://www.instagram.com/shounenbrace/p/Dd1r_XgCLKC/",
       "placeholder": false
     },
     {
-      "name": "Creation 02",
+      "name": "Bag charm",
       "category": "Example creation",
-      "description": "An example of our beadwork, from Instagram.",
+      "description": "Blue beaded strands with a bow, a shell and a lace ribbon.",
       "alt": "Blue and silver beaded charm strands with a bow and lace ribbon hanging from a bag",
       "image": "assets/instagram/creation-02.jpg",
       "source": "https://www.instagram.com/shounenbrace/p/DdwVsiXiO51/",
       "placeholder": false
     },
     {
-      "name": "Creation 03",
+      "name": "Phone charm",
       "category": "Example creation",
-      "description": "A beaded phone charm, shown from a few angles.",
+      "description": "A beaded phone charm with a silver star, shown from a few angles.",
       "images": [
         {
           "src": "assets/instagram/creation-03-a.jpg",
@@ -35,6 +35,27 @@
         {
           "src": "assets/instagram/creation-03-c.jpg",
           "alt": "The beaded charm laid on a dark wooden surface"
+        }
+      ],
+      "source": null,
+      "placeholder": false
+    },
+    {
+      "name": "Phone charm",
+      "category": "Example creation",
+      "description": "A black, white and silver beaded phone strap with a flower and star accent.",
+      "images": [
+        {
+          "src": "assets/instagram/phone-charm-a.jpg",
+          "alt": "Black, white and silver beaded phone strap with a flower frame bead, a black star and a swan charm, next to a phone"
+        },
+        {
+          "src": "assets/instagram/phone-charm-b.jpg",
+          "alt": "The beaded strap attached to a phone, laid on a black surface"
+        },
+        {
+          "src": "assets/instagram/phone-charm-c.jpg",
+          "alt": "Closer view of the black and white beaded strap attached to a phone"
         }
       ],
       "source": null,

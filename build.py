@@ -72,7 +72,7 @@ def layout(title, desc, body, depth, current):
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="{rel('/', depth)}" aria-label="{e(BRAND)} home"><span class="logo-badge sm"><img src="{a}assets/brand/logo-star.png" alt="" width="40" height="40"></span><span class="brand-name">Shounen<b>Brace</b></span></a>
+    <a class="brand" href="{rel('/', depth)}" aria-label="{e(BRAND)} home"><span class="logo-badge sm"><img class="star" src="{a}assets/brand/logo-star.png" alt="" width="24" height="24"><img class="ring" src="{a}assets/brand/bracelet-ring.png" alt="" width="52" height="52"></span><span class="brand-name">Shounen<b>Brace</b></span></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav"><span class="sr">Menu</span><i></i><i></i><i></i></button>
     <nav id="nav" class="nav" aria-label="Primary">
       <ul>{nav}</ul>
@@ -170,11 +170,11 @@ def reviews_tile(depth):
 
 def build_home():
     t1, t2 = site["heroTitle"]
-    featured = "".join(product_card(p, i).replace('src="../', 'src="') for i, p in enumerate(catalog[:3]))
+    featured = [product_card(p, i).replace('src="../', 'src="') for i, p in enumerate(catalog)]
     body = f"""<section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-art">
-      <span class="orbit" aria-hidden="true"><i class="st k" style="left:8%;top:30%;--z:14px"></i><i class="st g" style="left:22%;top:88%;--z:10px"></i><i class="st k" style="left:50%;top:100%;--z:16px"></i><i class="st g" style="left:78%;top:92%;--z:9px"></i><i class="st k" style="left:92%;top:58%;--z:13px"></i><i class="st g" style="left:70%;top:8%;--z:10px"></i></span><span class="sparks" aria-hidden="true"><i class="st tw g" style="left:-6%;top:12%;--z:12px;animation-delay:0s"></i><i class="st tw k" style="left:104%;top:26%;--z:9px;animation-delay:1.2s"></i><i class="st tw k" style="left:-4%;top:74%;--z:9px;animation-delay:2.1s"></i><i class="st tw g" style="left:100%;top:90%;--z:12px;animation-delay:0.6s"></i></span><span class="logo-badge lg"><img src="assets/brand/logo-star.png" alt="ShounenBrace logo: a monochrome star with the letters SB" width="400" height="392"></span>
+      <span class="orbit" aria-hidden="true"><i class="st k" style="left:8%;top:30%;--z:14px"></i><i class="st g" style="left:22%;top:88%;--z:10px"></i><i class="st k" style="left:50%;top:100%;--z:16px"></i><i class="st g" style="left:78%;top:92%;--z:9px"></i><i class="st k" style="left:92%;top:58%;--z:13px"></i><i class="st g" style="left:70%;top:8%;--z:10px"></i></span><span class="sparks" aria-hidden="true"><i class="st tw g" style="left:-6%;top:12%;--z:12px;animation-delay:0s"></i><i class="st tw k" style="left:104%;top:26%;--z:9px;animation-delay:1.2s"></i><i class="st tw k" style="left:-4%;top:74%;--z:9px;animation-delay:2.1s"></i><i class="st tw g" style="left:100%;top:90%;--z:12px;animation-delay:0.6s"></i></span><span class="logo-badge lg"><img class="star" src="assets/brand/logo-star.png" alt="ShounenBrace logo: a monochrome star with the letters SB, circled by a beaded bracelet" width="400" height="392"><img class="ring" src="assets/brand/bracelet-ring.png" alt="" width="590" height="590"></span>
     </div>
     <div class="hero-copy">
       <p class="eyebrow">{e(site['heroEyebrow'])}</p>
@@ -204,12 +204,16 @@ def build_home():
   <div class="wrap">
     <div class="section-head reveal">
       <p class="eyebrow">Creations</p>
-      <h2 class="display">Our <span class="accent">creations</span></h2>
-      <p class="muted">A few examples of our handmade beadwork, taken from our Instagram. Message us there to order.</p>
+      <h2 class="display">The <span class="accent">creations</span></h2>
+      <p class="muted">A few examples of the handmade beadwork, taken from the ShounenBrace Instagram. Send a message there to order.</p>
     </div>
-    <div class="grid">{featured}{reviews_tile(0)}</div>
+    <div class="grid">{"".join(featured)}</div>
     <p class="center"><a class="btn btn-ghost" href="{rel('/shop', 0)}">View all</a></p>
   </div>
+</section>
+
+<section class="section reviews-section">
+  <div class="wrap">{reviews_tile(0)}</div>
 </section>
 
 <section class="section cta-band">
@@ -229,15 +233,16 @@ def build_shop():
         chips = '<button class="chip" aria-pressed="true" data-filter="all">All</button>' + "".join(
             f'<button class="chip" aria-pressed="false" data-filter="{e(c)}">{e(c)}</button>' for c in cats)
         filt = f'<div class="chips" role="group" aria-label="Filter by category">{chips}</div>'
-    cards = "".join(product_card(p, i) for i, p in enumerate(catalog))
+    cards = [product_card(p, i) for i, p in enumerate(catalog)]
     body = page_head("Shop", "Creations",
-                     "Examples of our beadwork from Instagram. To order or ask about custom pieces, send us a DM.") + f"""
+                     "Examples of the beadwork from Instagram. To order or ask about custom pieces, send a DM.") + f"""
 <section class="section"><div class="wrap">
   <div class="notice" role="note"><strong>For the owner:</strong> edit <code>data/products.json</code> and run <code>python3 build.py</code>. Delete the placeholder entries when real ones are added.</div>
   {filt}
-  <div class="grid" id="grid">{cards}{reviews_tile(1)}</div>
+  <div class="grid" id="grid">{"".join(cards)}</div>
   <p id="empty" class="muted center" hidden>No items in this category.</p>
-</div></section>"""
+</div></section>
+<section class="section reviews-section"><div class="wrap">{reviews_tile(1)}</div></section>"""
     return layout("Shop", "Browse ShounenBrace offerings.", body, 1, "/shop")
 
 
@@ -246,7 +251,7 @@ def build_about():
     body = page_head("About", site["about"]["title"]) + f"""
 <section class="section"><div class="wrap narrow prose reveal">
   {paras}
-  <p>See our latest work on <a href="{e(IG)}" target="_blank" rel="noopener noreferrer">Instagram</a>.</p>
+  <p>See the latest work on <a href="{e(IG)}" target="_blank" rel="noopener noreferrer">Instagram</a>.</p>
 </div></section>"""
     return layout("About", "About ShounenBrace.", body, 1, "/about")
 
@@ -256,7 +261,7 @@ def build_faq():
         f'<details class="reveal"><summary>{e(f["q"])}</summary><p>{e(f["a"])}</p></details>'
         for f in site["faq"])
     body = page_head("FAQ", "Frequently asked questions",
-                     "Ordering, payment, delivery and how to reach us.") + f"""
+                     "Ordering, payment, delivery and how to get in touch.") + f"""
 <section class="section"><div class="wrap narrow faq">{items}</div></section>"""
     return layout("FAQ", "ShounenBrace frequently asked questions.", body, 1, "/faq")
 

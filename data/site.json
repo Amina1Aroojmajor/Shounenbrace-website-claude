@@ -10,7 +10,7 @@
     "Brace"
   ],
   "heroLead": {
-    "text": "Welcome to the ShounenBrace website, home to handmade beaded accessories and jewellery. Browse our creations and message us on Instagram to order."
+    "text": "Welcome to the ShounenBrace website, home to handmade beaded accessories and jewellery. Browse the creations and send a message on Instagram to order."
   },
   "ticker": [
     "ShounenBrace",
@@ -39,31 +39,31 @@
   "faq": [
     {
       "q": "How do I place an order?",
-      "a": "Send us a DM on Instagram (@shounenbrace). Custom items are available too."
+      "a": "Send a DM on Instagram (@shounenbrace). Custom items are available too."
     },
     {
       "q": "What is the price range?",
-      "a": "The main discussion about price happens in messages. Generally, string jewellery costs less than metal jewellery; these are the two main bases we use. Send us a DM on Instagram (@shounenbrace) for a price."
+      "a": "The main discussion about price happens in messages. Generally, string jewellery costs less than metal jewellery; these are the two main bases used. Send a DM on Instagram (@shounenbrace) for a price."
     },
     {
       "q": "What payment methods are accepted?",
-      "a": "We accept Easypaisa, JazzCash and bank transfer."
+      "a": "Easypaisa, JazzCash and bank transfer are accepted."
     },
     {
       "q": "Where do you deliver and how long does it take?",
-      "a": "We deliver within Pakistan. Delivery fees apply, and the price varies based on the area and distance. Message us on Instagram to ask about delivery times."
+      "a": "Delivery is available within Pakistan. Delivery fees apply, and the price varies based on the area and distance. Send a message on Instagram to ask about delivery times."
     },
     {
       "q": "How can I contact you?",
-      "a": "You can contact us only through Instagram, at @shounenbrace."
+      "a": "ShounenBrace can only be contacted through Instagram, at @shounenbrace."
     },
     {
       "q": "When can I expect a reply?",
-      "a": "The fastest replies usually come between 3pm and 9pm, when we’re most active. Other times may or may not work! Messages won’t usually be left for over a day, though."
+      "a": "The fastest replies usually come between 3pm and 9pm, the most active hours. Other times may or may not work! Messages won’t usually be left for over a day, though."
     }
   ],
   "contact": {
-    "intro": "You can contact us only through Instagram, at @shounenbrace.",
+    "intro": "ShounenBrace can only be contacted through Instagram, at @shounenbrace.",
     "channels": [
       {
         "label": "Instagram",
@@ -77,8 +77,8 @@
     "eyebrow": "About the business",
     "title": "Handmade beadwork, made for you",
     "paragraphs": [
-      "ShounenBrace is a small beaded jewellery brand. We specialise in handmade bracelets and keychains, along with bag charms and other beaded pieces, with designs inspired by anime, fandoms and more.",
-      "We deliver across Pakistan, and we love making custom pieces: tell us the colours, characters or style you have in mind and we will bring it to life."
+      "ShounenBrace is a small beaded jewellery brand specialising in handmade bracelets and keychains, along with bag charms and other beaded pieces, with designs inspired by anime, fandoms and more.",
+      "ShounenBrace delivers across Pakistan and loves making custom pieces: share the colours, characters or style you have in mind and it will be brought to life."
     ],
     "points": [
       {
@@ -95,7 +95,7 @@
       },
       {
         "title": "Pan-Pakistan delivery",
-        "text": "We deliver across Pakistan. Delivery fees apply."
+        "text": "Delivery is available across Pakistan. Delivery fees apply."
       }
     ]
   }
